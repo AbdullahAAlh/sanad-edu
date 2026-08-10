@@ -1,0 +1,8 @@
+{
+  "name": "Remix سَنَد | Sanad",
+  "description": "سَنَد | Sanad - مساعد ذكي لمعلمي التربية الخاصة",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
